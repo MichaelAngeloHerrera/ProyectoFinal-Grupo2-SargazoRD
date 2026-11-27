@@ -1,0 +1,69 @@
+{
+  "playas": [
+    {
+      "id": 1,
+      "nombre": "Playa Bayahibe",
+      "municipio": "La Romana",
+      "zona": "Bayahibe",
+      "latitud": 18.3706,
+      "longitud": -68.84
+    },
+    {
+      "id": 2,
+      "nombre": "Playa Bavaro",
+      "municipio": "Punta Cana",
+      "zona": "Punta Cana",
+      "latitud": 18.6786,
+      "longitud": -68.4189
+    },
+    {
+      "id": 3,
+      "nombre": "Playa Minitas",
+      "municipio": "La Romana",
+      "zona": "La Romana",
+      "latitud": 18.4097,
+      "longitud": -68.9147
+    }
+  ],
+  "incidencias": [
+    {
+      "id": 1,
+      "playaId": 1,
+      "severidad": "critico",
+      "cantidadEstimada": "alta",
+      "descripcion": "Orilla cubierta por completo",
+      "estado": "pendiente",
+      "fecha": "2026-11-01"
+    },
+    {
+      "id": 2,
+      "playaId": 2,
+      "severidad": "bajo",
+      "cantidadEstimada": "baja",
+      "descripcion": "Algunas manchas en la orilla",
+      "estado": "pendiente",
+      "fecha": "2026-11-02"
+    },
+    {
+      "id": 3,
+      "playaId": 3,
+      "severidad": "bajo",
+      "cantidadEstimada": "baja",
+      "descripcion": "Se está empezando a acumular sargazo en la orilla, pero por el momento no es una gran cantidad.",
+      "estado": "pendiente",
+      "fecha": "2026-11-26"
+    }
+  ],
+  "acciones": [
+    {
+      "id": 1,
+      "incidenciaId": 1,
+      "equipo": "Equipo de limpieza La Romana",
+      "descripcion": "Retiro de sargazo con rastrillos",
+      "fecha": "2026-11-02"
+    }
+  ],
+  "siguientePlayaId": 4,
+  "siguienteIncidenciaId": 4,
+  "siguienteAccionId": 2
+}
